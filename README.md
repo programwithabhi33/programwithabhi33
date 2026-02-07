@@ -42,8 +42,3 @@
 [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neovim/neovim-original.svg" height="40" alt="Neovim">](https://neovim.io/)&nbsp;&nbsp;
 [<img src="https://raw.githubusercontent.com/tmux/tmux/master/logo/tmux-logo.svg" height="40" alt="tmux">](https://github.com/tmux/tmux)
 [<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" height="40" alt="Docker">](https://www.docker.com/)&nbsp;&nbsp;
-
-
-## Github Statistics
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=programwithabhi33&layout=pie)](https://github.com/anuraghazra/github-readme-stats)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=programwithabhi33&show_icons=true&theme=dracula)
