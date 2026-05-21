@@ -1,5 +1,5 @@
 
-![Logo](https://programwithabhi.vercel.app/banner/me-banner.png)
+![Logo](https://programwithabhi.vercel.app/banner/my-banner.png)
 # Hi, I'm Abhishek Biranje!
 
 
